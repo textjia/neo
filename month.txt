@@ -3,7 +3,7 @@
 
 11/26
 
-. 29 
+. 29 - c.ray $ ele
 . 30 - c.ele co tree, c.st farm
 
 12/26
