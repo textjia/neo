@@ -16,7 +16,9 @@ ins - instructions
 int - internet
 lic - license
 min - minutes
+mov - move
 net - netflix
+oll - ollies
 opt - optional
 par - parmesan
 pmt - paramount

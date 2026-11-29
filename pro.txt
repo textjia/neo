@@ -5,7 +5,7 @@
 $ - sell, buy
 4 - for 
 a - 
-b - 
+b - batesville
 c - call 
 d - do 
 e - eat 
