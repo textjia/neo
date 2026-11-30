@@ -3,12 +3,11 @@
 
 11/26
 
-. 29 - c.ray $ ele
-. 30 - c.ele co tree, c.st farm
+. 30 - c.ele co tree, c.st farm, g.usps x add, g.ray $ ele
 
 12/26
 
-. 01 - x cal.txt 4 dec
+. 01 - x cal.txt 4 dec, c.tree trim svc
 . 02 
 . 03 
 . 04 

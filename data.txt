@@ -5,6 +5,7 @@ assessor off .... 04
 arbyrd city ..... 01
 elec ............ 03
 gas liberty ..... 02
+west, keith ..... 06
 
 [01]
 
@@ -32,6 +33,13 @@ mo assessor
 
 u-pull save
 (870)333-5287
+
+[06]
+
+keith west
+email: keith.west.1964@gmail.com
+phone: 727-226-0295
+bday: 12/20
 
 
 
