@@ -9,6 +9,7 @@ ck - check
 co - company
 ct - cut
 cz - cheese
+gb - garbage
 gp - garlic powder
 hu - hulu
 mv - move

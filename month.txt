@@ -1,32 +1,31 @@
 [month]
 ....................
 
-12/26
+[12/26]
 
-. 01 - x cal.txt 4 dec, c.tree trim svc, c.ss add x
-. 02 
-. 03 
+. 02 - z cal.txt 4 dec 27, c.ele co tree trim, 10:30a russell truck ass appt, 
+. 03 - gb
 . 04 
 . 05 
 . 06 - $ AAA
 . 07
 . 08
 . 09
-. 10
+. 10 - gb
 . 11 
 . 12
 . 13
 . 14
 . 15
 . 16
-. 17
+. 17 - gb 
 . 18 
 . 19
 . 20
 . 21
-. 22
+. 22 - ss$6
 . 23
-. 24
+. 24 - gb
 . 25
 . 26
 . 27
