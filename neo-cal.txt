@@ -19,6 +19,7 @@
 auto u-pull ..... 05
 assessor off .... 04
 arbyrd city ..... 01
+dean baker bv ... 07
 elec ............ 03
 gas liberty ..... 02
 st farm mo ...... 06
@@ -54,6 +55,17 @@ u-pull save
 
 st farm mo, kennett 
 jessica - (573)333-1232
+
+[07]
+
+dean baker 
+batesville
+2050 n central ave 
+batesville 
+ph: (870)834-1910
+hr: m-f: 8a-5p, 
+sat: 9a-4p
+sun: closed
 
 [brussel sprouts]
 

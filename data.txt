@@ -3,6 +3,7 @@
 auto u-pull ..... 05
 assessor off .... 04
 arbyrd city ..... 01
+dean baker bv ... 08
 elec ............ 03
 gas liberty ..... 02
 st farm mo ...... 07
@@ -38,14 +39,28 @@ u-pull save
 [06]
 
 keith west
-email: keith.west.1964@gmail.com
+keith.west.1964@
+gmail.com
 phone: 727-226-0295
 bday: 12/20
 
 [07]
 
 st farm mo 
-jessica - (573)333-1232
+jessica
+(573)333-1232
+
+[08]
+
+dean baker 
+batesville
+2050 n central ave 
+batesville 
+ph: (870)834-1910
+hr: m-f: 8a-5p, 
+sat: 9a-4p
+sun: closed
+
 
 
 
