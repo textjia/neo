@@ -4,6 +4,7 @@ af - air fryer
 bf - breakfast
 bp - black pepper
 bs - brussel sprouts
+ch - chess
 ck - check
 co - company
 ct - cut
