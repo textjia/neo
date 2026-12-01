@@ -1,9 +1,8 @@
 [call]
 ....................
 . ele co - ct tree
-. st farm
-. s - c. ray $ auto
-.
+. st farm mo < 5/27
+. ss add x
 .
 .
 .

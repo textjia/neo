@@ -1,15 +1,19 @@
 [key] 
 ....................
 amz - amazon
+apt - appointment
 ass - assessment
 bas - basket
 bot - bottom
 bsv - balsalmic vin
 coo - cook
 csp - chrispy
+det - details
+dif - difference
 dis - disney
 ele - electric
 ext - extra
+gpt - chat gpt
 hon - honey
 ing - ingredients
 ins - instructions

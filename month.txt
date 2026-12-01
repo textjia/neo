@@ -1,13 +1,9 @@
 [month]
 ....................
 
-11/26
-
-. 30 - c.ele co tree, c.st farm, g.usps x add, g.ray $ ele
-
 12/26
 
-. 01 - x cal.txt 4 dec, c.tree trim svc
+. 01 - x cal.txt 4 dec, c.tree trim svc, c.ss add x
 . 02 
 . 03 
 . 04 
@@ -41,7 +37,7 @@
 
 01/27
 
-. 01 
+. 01 - c.tax ass for ar and mo, gpt.dif
 . 02 
 . 03 
 . 04 
@@ -72,6 +68,8 @@
 . 29 
 . 30
 . 31
+
+05/27 - get tag, lic, title x from ar to mo
 
 
 

@@ -3,16 +3,15 @@
 
 [2026]
 
-11
 12 
 
 [2027]
 
-01
+01 - c.tax ass
 02
 03
-04 - x appl tv
-05 - h20 filter
+04 - x appl tv, c.tax ass ar/mo, gpt.det
+05 - h20 filter, ar tax exp
 06
 07
 08

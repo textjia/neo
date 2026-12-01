@@ -7,9 +7,6 @@
 
 [do]
 
-. move rv
-. get title 
-. sell element 
 . change address usps 
 . get tree branch cut by elec co 
 . 11/21 - 4/22 : apple tv cancel $6.99/6 months end back to $14.99/months
@@ -24,6 +21,7 @@ assessor off .... 04
 arbyrd city ..... 01
 elec ............ 03
 gas liberty ..... 02
+st farm mo ...... 06
 
 [01]
 
@@ -51,6 +49,11 @@ mo assessor
 
 u-pull save
 (870)333-5287
+
+[06]
+
+st farm mo, kennett 
+jessica - (573)333-1232
 
 [brussel sprouts]
 
