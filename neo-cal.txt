@@ -2,17 +2,21 @@
 
 [cal]
 
-11/30 - m - c.ele co.cut tree, c.st farm, g.usps x add, g.ray $ ele
-12/01 - t - 
+12/03 - m - c.ele co.cut tree
+12/04 - r - 
+12/05 - f - g.mom.bv
+12/06 - s - 
+12/07 - s - 
+12/08 - m - 
+12/09 - t - g.wmt.mom.$500
+12/10 - w - gb
 
 [do]
 
-. change address usps 
 . get tree branch cut by elec co 
 . 11/21 - 4/22 : apple tv cancel $6.99/6 months end back to $14.99/months
 . 01/22 - assessments
 . change license
-. notify ss new address
 
 [data]
 ....................
