@@ -2,9 +2,8 @@
 
 [cal]
 
-12/03 - m - c.ele co.cut tree
-12/04 - r - 
-12/05 - f - g.mom.bv
+12/04 - r - c.elec co.x tree,g.mom bv
+12/05 - f - 
 12/06 - s - 
 12/07 - s - 
 12/08 - m - 

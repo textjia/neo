@@ -3,10 +3,8 @@
 
 [12/26]
 
-. 03 - z cal.txt 4 
-dec 27, c.ele co 
-tree trim
-. 04 
+. 04 - c.ele co.tree 
+trim,x.cal.txt.4 dec 27
 . 05 
 . 06 
 . 07
