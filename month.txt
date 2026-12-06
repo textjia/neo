@@ -3,11 +3,7 @@
 
 [12/26]
 
-. 04 - c.ele co.tree 
-trim,x.cal.txt.4 dec 27
-. 05 
-. 06 
-. 07
+. 07 - c.ele co tree,x.cal.txt.4.12/27
 . 08 - g.wmt get mom $500
 . 09
 . 10 - gb
@@ -17,7 +13,7 @@ trim,x.cal.txt.4 dec 27
 . 14
 . 15
 . 16
-. 17 - gb 
+. 17 - gb,remind.jj.heart.pills
 . 18 
 . 19
 . 20

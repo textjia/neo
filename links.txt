@@ -5,12 +5,6 @@
 
 [12/2026]
 
-01.t:x.cal.txt
-02.w:c.ele co tree, 
-10:30a russel truck
-03.r:
-04.f:
-05.s:
 06.s:
 07.m:
 08.t:

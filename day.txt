@@ -8,6 +8,8 @@
 . n.12/14 - hulu dis+ ends
 . c.elec co tree trim
 . c.termite 10/27
+. pay int $
+. pay water+sew
 
 [ch]
 
