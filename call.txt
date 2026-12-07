@@ -2,7 +2,7 @@
 ....................
 . ele co - ct tree
 . st farm mo < 5/27
-. ss add x
+. 
 .
 .
 .

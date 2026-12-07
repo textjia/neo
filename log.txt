@@ -1,5 +1,7 @@
 [log]
 ....................
+12/07 - pd.water $, pd.int + ele $
+12/06 - cat.sick
 12/05 - [cleaned floors living and kitchen and hall],coo.wings.buf air + slow coo
 12/04 - g.visit mom bv,g.sakura lunch,g.hd buy wood for mom
 12/03 - coo.ch wings garlic parm + tater wedges,d.put 2 desks together,d.put chair together

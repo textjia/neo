@@ -3,14 +3,17 @@
 
 [12/26]
 
-. 07 - c.ele co tree,x.cal.txt.4.12/27
-. 08 - g.wmt get mom $500
+. 07 - c.ele co tree
+x.cal.txt.4.12/27
+. 08 - g.wmt get mom 
+$500,c.elec co tree, 
+x.cal txt 4 12/26
 . 09
 . 10 - gb
 . 11 
 . 12
 . 13
-. 14
+. 14 - dis hulu ends
 . 15
 . 16
 . 17 - gb,remind.jj.heart.pills
