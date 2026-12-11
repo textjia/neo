@@ -14,8 +14,8 @@ x.cal txt 4 12/26
 . 12
 . 13
 . 14 - dis hulu ends
-. 15
-. 16
+. 15 - 12p amazon call in
+. 16 - mom wh g.dl place
 . 17 - gb,remind.jj.heart.pills
 . 18 
 . 19
