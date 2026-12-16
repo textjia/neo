@@ -62,6 +62,15 @@ hr: m-f: 8a-5p,
 sat: 9a-4p
 sun: closed
 
+[09]
+
+PostNet paragould
+1711 Paragould Plaza
+paragould, AR 
+(870)240-0569 
+M-F:8a-6p, Sat:10a-3p, Sun:closed
+
+
 
 
 

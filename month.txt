@@ -3,10 +3,9 @@
 
 [12/26]
 
-. 15 - x.cal txt 4 12/26, c.ele co tree
 . 16 - mom wh g.dl place, gb
 . 17 - gb,remind.jj.heart.pills
-. 18 
+. 18 - x.cal txt 4 12/26, c.elec co tree x
 . 19
 . 20
 . 21
