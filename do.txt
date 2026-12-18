@@ -1,7 +1,7 @@
 [do]
 ....................
 . burn trash
-. usps add change
+. 
 .
 .
 .
