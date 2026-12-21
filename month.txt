@@ -3,11 +3,6 @@
 
 [12/26]
 
-. 16 - mom wh g.dl place, gb
-. 17 - gb,remind.jj.heart.pills
-. 18 - x.cal txt 4 12/26, c.elec co tree x
-. 19
-. 20
 . 21
 . 22 - ss$6
 . 23
@@ -38,7 +33,7 @@
 . 14
 . 15
 . 16
-. 17
+. 17 - john john heart pill
 . 18 
 . 19
 . 20

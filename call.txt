@@ -1,7 +1,7 @@
 [call]
 ....................
 . st farm mo < 5/27
-. usps arbyrd re add x
+. 
 .
 .
 .
